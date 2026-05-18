@@ -46,14 +46,14 @@ Since this project relies purely on vanilla technologies, there are no dependenc
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/YOUR_USERNAME/your-cafe-repo-name.git
+git clone https://github.com/YOUR_USERNAME/your-cafe-website-name.git
 
 ```
 
 
 2. **Navigate into the directory:**
 ```bash
-cd your-cafe-repo-name
+cd your-cafe-website-name
 
 ```
 
